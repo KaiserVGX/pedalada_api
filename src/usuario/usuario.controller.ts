@@ -2,7 +2,7 @@ import { Body, Controller, Get, Param, Post, Query } from '@nestjs/common';
 import { UsuarioService } from './usuario.service';
 import { UsuarioRequestDto } from './dto/usuario_request.dto';
 
-@Controller('usuarios')
+@Controller('usuario')
 export class UsuarioController {
 
     constructor(private readonly usuarioService: UsuarioService){}
@@ -26,8 +26,8 @@ export class UsuarioController {
  //   }
 
     //http://localhost:3000/usuarios
-  //  @Post()
-  //  addUsuario(@Body() request: UsuarioRequestDto){
-  //      this.usuarioService.novoUsuario(request)
- //   }
+   @Post()
+   async addUsuario(@Body() request: UsuarioRequestDto){
+      await this.usuarioService.novoUsuario(request)
+   }
 }

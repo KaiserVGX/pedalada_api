@@ -12,8 +12,18 @@ export class UsuarioService {
         private readonly usuarioReposiory: Repository<usuariomodel>
     ){}
     
-     async novoUsuarios(request: UsuarioRequestDto): Promise<void> {
+    
+    async novoUsuario(request: UsuarioRequestDto): Promise<void> {
+        const existeUsuario = await this.usuarioReposiory.findOne({
+            where: {
+            email: request.email
+          }
+        })
+        
+        if (existeUsuario) throw new BadRequestException('Usuário já cadastro') 
         await this.usuarioReposiory.save(request)
-   }
+   
+    
+    }
 }
     
