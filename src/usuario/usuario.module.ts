@@ -2,10 +2,10 @@ import { Module } from '@nestjs/common';
 import { UsuarioController } from './usuario.controller';
 import { UsuarioService } from './usuario.service';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { usuariomodel } from './usuario.model';
+import { UsuarioModel } from './usuario.model';
 
 @Module({
-  imports:[TypeOrmModule.forFeature([usuariomodel])],
+  imports:[TypeOrmModule.forFeature([UsuarioModel])],
   controllers: [UsuarioController],
   providers: [UsuarioService]
 })

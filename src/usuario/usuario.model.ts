@@ -1,7 +1,7 @@
 import { Column, CreateDateColumn, Entity, PrimaryGeneratedColumn } from "typeorm"
 
 @Entity("usuarios")
-export class usuariomodel {
+export class UsuarioModel {
     
     @PrimaryGeneratedColumn('uuid')
     id: string

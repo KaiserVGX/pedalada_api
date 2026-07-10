@@ -22,7 +22,7 @@ import { join } from 'path';
       database: "pedaladbt",
       autoLoadEntities: true,
       migrations: [
-        join(__dirname, 'migrations', '*(.ts,.js)'),
+        join(__dirname, 'migrations', '*{.ts,.js}')
       ],
       migrationsRun: true
     
