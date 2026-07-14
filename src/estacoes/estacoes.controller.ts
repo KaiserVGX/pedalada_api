@@ -30,6 +30,6 @@ export class EstacoesController {
         }
 
         return estacoes
-    }
+}
 }
 
