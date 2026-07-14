@@ -4,6 +4,7 @@ import { UsuarioModule } from './usuario/usuario.module';
 import { ConfigModule } from '@nestjs/config'
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { join } from 'path';
+import { EstacoesModule } from './estacoes/estacoes.module';
 
 
 
@@ -28,7 +29,9 @@ import { join } from 'path';
     
     }),
   
-     UsuarioModule],
+     UsuarioModule,
+  
+     EstacoesModule],
   providers: [AppService]
 })
 export class AppModule {}
